@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pentspeck — Precision Calculators</title>
+  <meta name="description" content="Pentspeck Calculators — Precision tools with modern design." />
+  <link rel="stylesheet" href="style.css">
+  <!-- AOS for scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <div id="progress"></div>
+
+  <header class="nav glass" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#">Pentspeck</a>
+      <nav class="links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button id="hamburger" aria-label="Open menu" class="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-gradient"></div>
+      <div class="container hero-inner">
+        <h1 class="hero-title" data-aos="fade-up">Pentspeck Calculators</h1>
+        <p class="hero-sub" data-aos="fade-up" data-aos-delay="120">Precision Tools. Modern Design.</p>
+        <div class="hero-ctas" data-aos="fade-up" data-aos-delay="240">
+          <a href="#products" class="btn primary">Explore Products</a>
+          <a href="#about" class="btn ghost">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section products">
+      <div class="container">
+        <div class="section-head" data-aos="fade-right">
+          <h2>Products</h2>
+          <div class="search-wrap">
+            <input id="search" placeholder="Search products..." />
+          </div>
+        </div>
+
+        <div id="filters" class="filters" data-aos="fade-left">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="financial">Financial</button>
+          <button data-filter="engineering">Engineering</button>
+          <button data-filter="utility">Utility</button>
+        </div>
+
+        <div id="product-grid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" data-aos="fade-up">
+      <div class="container">
+        <h2>About Pentspeck</h2>
+        <p>We build precision calculation tools with a focus on clarity, performance, and beautiful interfaces.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" data-aos="fade-up">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Questions? Reach out at <a href="tel:0729221666">📞 0729221666</a> or <a href="mailto:hello@pentspeck.example">hello@pentspeck.example</a></p>
+        <p><strong>Fill the Google Form to order:</strong> <a href="https://forms.gle/TyP7BwGcFxpLq1EN6" target="_blank">https://forms.gle/TyP7BwGcFxpLq1EN6</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand-col">
+        <div class="brand">Pentspeck</div>
+        <p>Precision tools for modern creators.</p>
+      </div>
+      <div class="links-col">
+        <div>Follow</div>
+        <div class="socials">
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="GitHub">GitHub</a>
+        </div>
+      </div>
+      <div class="legal-col">© <span id="year"></span> Pentspeck. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <button id="back-to-top" title="Back to top">↑</button>
+
+  <a id="help-float" class="help-float" href="#contact" title="Contact support">?</a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/gsap.min.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>

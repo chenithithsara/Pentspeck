@@ -27,7 +27,7 @@ body{
 .hamburger span{display:block;width:18px;height:2px;background:var(--muted);margin:3px 0;transition:all .25s}
 
 /* HERO */
-.hero{position:relative;min-height:90vh;display:flex;align-items:flex-end;background-image:linear-gradient(180deg, rgba(4,6,12,0.45), rgba(4,6,12,0.35)), url('Pentspeck.JPG');background-size:cover;background-position:center}
+.hero{position:relative;min-height:70vh;display:flex;align-items:flex-end;background-image:linear-gradient(180deg, rgba(4,6,12,0.45), rgba(4,6,12,0.35)), url('Pentspeck.JPG');background-size:cover;background-position:center}
 .hero-gradient{position:absolute;inset:0;background:radial-gradient( at 10% 20%, rgba(124,92,255,0.12), transparent 12%), radial-gradient(at 80% 70%, rgba(0,212,255,0.08), transparent 14%);pointer-events:none}
 .hero-inner{padding:20px 20px 120px}
 .hero-title{font-size:clamp(2rem,6vw,4rem);margin:0 0 8px;line-height:1.2}
@@ -88,7 +88,9 @@ body{
 }
 @media (max-width:600px){
   .grid{grid-template-columns:1fr}
-  .hero-inner{padding:80px 12px}
+  .hero-inner{padding:40px 12px 100px}
+  .hero-title{font-size:clamp(1.5rem,5vw,2.5rem);word-break:break-word}
+  .hero-ctas .btn{margin-right:8px;margin-bottom:8px;display:inline-block}
 }
 
 /* Dark mode always on */
